@@ -36,7 +36,12 @@ const Home = () => {
 				<VStack>
 					<Button>
 						<LinkOverlay href="https://twitter.com/nexus_106" isExternal>
-							X(Twitter)
+							X うるさいアカウント
+						</LinkOverlay>
+					</Button>
+					<Button>
+						<LinkOverlay href="https://x.com/kosei_hackbar" isExternal>
+							X エンジニア垢
 						</LinkOverlay>
 					</Button>
 					<Button>
